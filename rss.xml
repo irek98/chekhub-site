@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ЧекХаб — новые инструкции по выгрузке чеков из ОФД</title>
+    <link>https://chekhub.ru/</link>
+    <description>Новые разборы: выгрузка чеков из ОФД в Excel и 1С, позиции чеков, ошибки кабинетов, бесплатные инструменты.</description>
+    <language>ru</language>
+    <lastBuildDate>Sun, 29 Nov 2026 12:00:00 +0300</lastBuildDate>
+    <atom:link href="https://chekhub.ru/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Чеки для налоговой: как выгрузить из ОФД</title>
+      <link>https://chekhub.ru/articles/cheki-dlya-nalogovoj-iz-ofd.html</link>
+      <guid isPermaLink="true">https://chekhub.ru/articles/cheki-dlya-nalogovoj-iz-ofd.html</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 +0300</pubDate>
+      <description>Что приложить к пояснениям для ФНС: реестр чеков из ОФД, сменные отчёты, сверка сумм и типичные расхождения. Как собрать пакет за час и где взять позиции товаров.</description>
+    </item>
+    <item>
+      <title>Заказать выгрузку чеков из ОФД: 750 ₽, срок 1–3 дня</title>
+      <link>https://chekhub.ru/articles/zakazat-vygruzku-chekov-iz-ofd.html</link>
+      <guid isPermaLink="true">https://chekhub.ru/articles/zakazat-vygruzku-chekov-iz-ofd.html</guid>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 +0300</pubDate>
+      <description>Соберём чеки из вашего ОФД в Excel или CSV: от 750 ₽ за кассу, срок 1–3 рабочих дня. Пример файла — до оплаты; если ОФД не отдаст данные, вернём предоплату.</description>
+    </item>
+    <item>
+      <title>Файл .sig: что это и чем открыть — проверка подписи по шагам</title>
+      <link>https://chekhub.ru/articles/sig-fajl-chem-otkryt.html</link>
+      <guid isPermaLink="true">https://chekhub.ru/articles/sig-fajl-chem-otkryt.html</guid>
+      <pubDate>Wed, 25 Nov 2026 12:00:00 +0300</pubDate>
+      <description>Что такое файл .sig: подпись это или документ, как проверить электронную подпись без КриптоПро (Госуслуги, Контур.Крипто), где взять программу, почему .sig не открывается и как получить читаемый PDF.</description>
+    </item>
+    <item>
+      <title>Как выгрузить чеки из е-ОФД в Excel и PDF</title>
+      <link>https://chekhub.ru/articles/kak-vygruzit-cheki-iz-e-ofd.html</link>
+      <guid isPermaLink="true">https://chekhub.ru/articles/kak-vygruzit-cheki-iz-e-ofd.html</guid>
+      <pubDate>Tue, 24 Nov 2026 12:00:00 +0300</pubDate>
+      <description>Инструкция по кабинету e-ofd.ru: вход по ИНН, «Мои чеки», фильтры по дате и типу, выгрузка в ZIP с CSV, PDF чека поштучно, права пользователей и API.</description>
+    </item>
+    <item>
+      <title>Отчёт в ОФД: как сформировать, посмотреть и выгрузить</title>
+      <link>https://chekhub.ru/articles/otchet-v-ofd.html</link>
+      <guid isPermaLink="true">https://chekhub.ru/articles/otchet-v-ofd.html</guid>
+      <pubDate>Sat, 21 Nov 2026 12:00:00 +0300</pubDate>
+      <description>Отчёт в ОФД: отчёт о закрытии смены и реестр чеков — где искать в кабинете оператора, почему выборка пустая, лимиты тарифа и как забрать год по всем кассам.</description>
+    </item>
+    <item>
+      <title>Электронный чек не пришёл на почту: 7 причин и что делать</title>
+      <link>https://chekhub.ru/articles/chek-ne-prishel-na-pochtu.html</link>
+      <guid isPermaLink="true">https://chekhub.ru/articles/chek-ne-prishel-na-pochtu.html</guid>
+      <pubDate>Sun, 15 Nov 2026 12:00:00 +0300</pubDate>
+      <description>Почему чек не приходит на почту: адрес не указали, опечатка, спам-фильтр, касса без связи, маркетплейс. Что делать покупателю и продавцу и как найти чек по ФД и ФН.</description>
+    </item>
+    <item>
+      <title>Чек коррекции: что это, когда нужен и как найти его в ОФД</title>
+      <link>https://chekhub.ru/articles/chek-korrekcii-v-ofd.html</link>
+      <guid isPermaLink="true">https://chekhub.ru/articles/chek-korrekcii-v-ofd.html</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0300</pubDate>
+      <description>Когда продавец обязан сформировать чек коррекции, какие реквизиты обязательны, чем он отличается от возврата, где искать в ОФД и какие штрафы он снимает.</description>
+    </item>
+    <item>
+      <title>Сколько хранятся чеки в ОФД: сроки по закону и архив</title>
+      <link>https://chekhub.ru/articles/skolko-hranyatsya-cheki-v-ofd.html</link>
+      <guid isPermaLink="true">https://chekhub.ru/articles/skolko-hranyatsya-cheki-v-ofd.html</guid>
+      <pubDate>Fri, 13 Nov 2026 12:00:00 +0300</pubDate>
+      <description>5 лет у оператора фискальных данных и у продавца по 54-ФЗ, 4 года для налогов, 13–36 месяцев у ФН: почему в кабинете видно только год и как получить закрытый период.</description>
+    </item>
+    <item>
+      <title>Где найти электронный чек: почта, QR-код, кабинет ОФД</title>
+      <link>https://chekhub.ru/articles/gde-najti-elektronnyj-chek.html</link>
+      <guid isPermaLink="true">https://chekhub.ru/articles/gde-najti-elektronnyj-chek.html</guid>
+      <pubDate>Wed, 11 Nov 2026 12:00:00 +0300</pubDate>
+      <description>Куда приходит электронный чек по 54-ФЗ, как найти его в почте и SMS, проверить по QR в приложении ФНС, посмотреть в банке и запросить копию у магазина — и почему в кабинет ОФД покупателю войти нельзя.</description>
+    </item>
+    <item>
+      <title>Как выгрузить чеки из Астрал ОФД в Excel и 1С</title>
+      <link>https://chekhub.ru/articles/kak-vygruzit-cheki-iz-astral-ofd.html</link>
+      <guid isPermaLink="true">https://chekhub.ru/articles/kak-vygruzit-cheki-iz-astral-ofd.html</guid>
+      <pubDate>Wed, 04 Nov 2026 12:00:00 +0300</pubDate>
+      <description>Пошагово: вход в ЛК ofd.astralnalog.ru, раздел «Все чеки», отчёты в XLS из «Аналитики», лимит 10 касс и 62 дня, автоотчёты и загрузка чеков в 1С.</description>
+    </item>
+    <item>
+      <title>Как выгрузить чеки из Яндекс ОФД в Excel и CSV</title>
+      <link>https://chekhub.ru/articles/kak-vygruzit-cheki-iz-yandex-ofd.html</link>
+      <guid isPermaLink="true">https://chekhub.ru/articles/kak-vygruzit-cheki-iz-yandex-ofd.html</guid>
+      <pubDate>Wed, 04 Nov 2026 12:00:00 +0300</pubDate>
+      <description>Пошагово: где в кабинете ofd.yandex.ru лежат чеки (и почему не в «Документах»), как выгрузить отчёт в CSV и XLSX и где взять позиции товаров.</description>
+    </item>
+    <item>
+      <title>Как выгрузить чеки с Эвотора в Excel и 1С</title>
+      <link>https://chekhub.ru/articles/kak-vygruzit-cheki-iz-evotor.html</link>
+      <guid isPermaLink="true">https://chekhub.ru/articles/kak-vygruzit-cheki-iz-evotor.html</guid>
+      <pubDate>Tue, 03 Nov 2026 12:00:00 +0300</pubDate>
+      <description>Эвотор — это касса, а не ОФД: где чеки в «Эвотор.Облаке», чем данные облака отличаются от фискальных, как выгрузить продажи и перенести их в 1С.</description>
+    </item>
+    <item>
+      <title>Выгрузка чеков из ОФД за год: собрать период в один файл</title>
+      <link>https://chekhub.ru/articles/kak-vygruzit-cheki-iz-ofd-za-god.html</link>
+      <guid isPermaLink="true">https://chekhub.ru/articles/kak-vygruzit-cheki-iz-ofd-za-god.html</guid>
+      <pubDate>Tue, 03 Nov 2026 12:00:00 +0300</pubDate>
+      <description>Как выгрузить чеки из ОФД за год, если кабинет режет период: 12 месяцев по кассам, склейка без дублей, лимит строк Excel и свод по месяцам.</description>
+    </item>
+    <item>
+      <title>Как выгрузить чеки из СБИС ОФД в Excel и 1С</title>
+      <link>https://chekhub.ru/articles/kak-vygruzit-cheki-iz-sbis-ofd.html</link>
+      <guid isPermaLink="true">https://chekhub.ru/articles/kak-vygruzit-cheki-iz-sbis-ofd.html</guid>
+      <pubDate>Tue, 03 Nov 2026 12:00:00 +0300</pubDate>
+      <description>Пошагово: где в СБИС ОФД реестр чеков и сменные отчёты, чем ограничен период, как забрать позиции через API и как перенести чеки в 1С без дублей.</description>
+    </item>
+    <item>
+      <title>Чек ОФД для авансового отчёта: где взять и что приложить</title>
+      <link>https://chekhub.ru/articles/chek-ofd-dlya-avansovogo-otcheta.html</link>
+      <guid isPermaLink="true">https://chekhub.ru/articles/chek-ofd-dlya-avansovogo-otcheta.html</guid>
+      <pubDate>Fri, 30 Oct 2026 12:00:00 +0300</pubDate>
+      <description>Как найти электронный чек в кабинете ОФД по ФД, ФПД или QR, что распечатать и приложить к авансовому отчёту, что делать, если чек потерян.</description>
+    </item>
+    <item>
+      <title>Как свести выручку по чекам ОФД с банковской выпиской</title>
+      <link>https://chekhub.ru/articles/kak-svesti-vyruchku-cheki-ofd-bank.html</link>
+      <guid isPermaLink="true">https://chekhub.ru/articles/kak-svesti-vyruchku-cheki-ofd-bank.html</guid>
+      <pubDate>Fri, 30 Oct 2026 12:00:00 +0300</pubDate>
+      <description>Порядок сверки: какие отчёты выгрузить из ОФД и банка, как свести их по датам, учесть эквайринг и возвраты, найти расхождение формулами Excel.</description>
+    </item>
+    <item>
+      <title>ОФД не отдаёт чеки за прошлый период: причины и что делать</title>
+      <link>https://chekhub.ru/articles/ofd-ne-otdaet-cheki-za-proshlyj-period.html</link>
+      <guid isPermaLink="true">https://chekhub.ru/articles/ofd-ne-otdaet-cheki-za-proshlyj-period.html</guid>
+      <pubDate>Fri, 30 Oct 2026 12:00:00 +0300</pubDate>
+      <description>Кабинет ОФД не показывает старые чеки: разбираем шесть причин — от закончившегося договора до лимита тарифа — и порядок действий, чтобы получить архив.</description>
+    </item>
+    <item>
+      <title>Как выгрузить чеки из ОФД в Google Таблицы</title>
+      <link>https://chekhub.ru/articles/vygruzka-chekov-iz-ofd-v-google-tablicy.html</link>
+      <guid isPermaLink="true">https://chekhub.ru/articles/vygruzka-chekov-iz-ofd-v-google-tablicy.html</guid>
+      <pubDate>Fri, 30 Oct 2026 12:00:00 +0300</pubDate>
+      <description>Четыре способа: импорт CSV, папка Drive, Apps Script с API ОФД и выгрузка под ключ. Пошагово, с кодом и разбором частых ошибок — кодировка, разделитель, дубли.</description>
+    </item>
+    <item>
+      <title>Как выгрузить чеки из Первого ОФД (1-ОФД) в Excel</title>
+      <link>https://chekhub.ru/articles/kak-vygruzit-cheki-iz-1-ofd.html</link>
+      <guid isPermaLink="true">https://chekhub.ru/articles/kak-vygruzit-cheki-iz-1-ofd.html</guid>
+      <pubDate>Wed, 28 Oct 2026 12:00:00 +0300</pubDate>
+      <description>Как выгрузить чеки из Первого ОФД (lk.1-ofd.ru) в Excel: что даёт «Контроль выручки», как работает синхронизация с 1С и что делать, если нужны позиции чеков.</description>
+    </item>
+    <item>
+      <title>Выгрузка чеков из ОФД с позициями в Excel</title>
+      <link>https://chekhub.ru/articles/kak-vygruzit-cheki-iz-ofd-s-poziciyami.html</link>
+      <guid isPermaLink="true">https://chekhub.ru/articles/kak-vygruzit-cheki-iz-ofd-s-poziciyami.html</guid>
+      <pubDate>Wed, 28 Oct 2026 12:00:00 +0300</pubDate>
+      <description>Почему в выгрузке нет позиций, какие отчёты и методы API отдают состав чека, как собрать наименования, количество и суммы без дублей. Сделаем за 1 250 ₽.</description>
+    </item>
+  </channel>
+</rss>
