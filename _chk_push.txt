@@ -1,0 +1,9 @@
+﻿git : To https://github.com/irek98/chekhub-site.git
+строка:1 знак:58
++ ... sktop\Порядок\Софт 2026\сайт_чеки'; git push origin main 2>&1 | Out-F ...
++                                         ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...hekhub-site.git:Stri 
+   ng) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   1364b41..f08ec52  main -> main
