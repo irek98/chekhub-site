@@ -5,8 +5,15 @@
     <link>https://chekhub.ru/</link>
     <description>Новые разборы: выгрузка чеков из ОФД в Excel и 1С, позиции чеков, ошибки кабинетов, бесплатные инструменты.</description>
     <language>ru</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:00:00 +0300</lastBuildDate>
     <atom:link href="https://chekhub.ru/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Касса не передаёт чеки в ОФД: причины и что делать</title>
+      <link>https://chekhub.ru/articles/kassa-ne-peredaet-cheki-v-ofd.html</link>
+      <guid isPermaLink="true">https://chekhub.ru/articles/kassa-ne-peredaet-cheki-v-ofd.html</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0300</pubDate>
+      <description>Почему касса не передаёт чеки в ОФД: связь, договор, настройки, ФН. Проверка за 10 минут, что делать с непереданными чеками и как выгрузить данные.</description>
+    </item>
     <item>
       <title>Чеки для налоговой: как выгрузить из ОФД</title>
       <link>https://chekhub.ru/articles/cheki-dlya-nalogovoj-iz-ofd.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://chekhub.ru/articles/kak-vygruzit-cheki-iz-1-ofd.html</guid>
       <pubDate>Wed, 28 Oct 2026 12:00:00 +0300</pubDate>
       <description>Как выгрузить чеки из Первого ОФД (lk.1-ofd.ru) в Excel: что даёт «Контроль выручки», как работает синхронизация с 1С и что делать, если нужны позиции чеков.</description>
-    </item>
-    <item>
-      <title>Выгрузка чеков из ОФД с позициями в Excel</title>
-      <link>https://chekhub.ru/articles/kak-vygruzit-cheki-iz-ofd-s-poziciyami.html</link>
-      <guid isPermaLink="true">https://chekhub.ru/articles/kak-vygruzit-cheki-iz-ofd-s-poziciyami.html</guid>
-      <pubDate>Wed, 28 Oct 2026 12:00:00 +0300</pubDate>
-      <description>Почему в выгрузке нет позиций, какие отчёты и методы API отдают состав чека, как собрать наименования, количество и суммы без дублей. Сделаем за 1 250 ₽.</description>
     </item>
   </channel>
 </rss>
